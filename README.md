@@ -15,7 +15,7 @@ Learning · Building · Breaking · Fixing
 ### Coding lately
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C168%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C168%20hrs%2045%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-535%20hrs%2044%20mins-blue?style=flat)
 
@@ -23,20 +23,21 @@ Learning · Building · Breaking · Fixing
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs 34 mins       █████████████████████░░░░   82.51 % 
-Python                   28 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
-Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
-SSH Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Markdown                 1 hr 33 mins        █████████████████░░░░░░░░   66.72 % 
+Python                   28 mins             █████░░░░░░░░░░░░░░░░░░░░   19.99 % 
+SSH Config               18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   33 repos            ████████████░░░░░░░░░░░░░   46.48 % 
-C++                      26 repos            █████████░░░░░░░░░░░░░░░░   36.62 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
-Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Python                   33 repos            ███████████░░░░░░░░░░░░░░   45.83 % 
+C++                      26 repos            █████████░░░░░░░░░░░░░░░░   36.11 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 ```
 
 
