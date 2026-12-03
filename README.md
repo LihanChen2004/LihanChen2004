@@ -15,29 +15,29 @@ Learning · Building · Breaking · Fixing
 ### Coding lately
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C169%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C170%20hrs%2013%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-535%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-536%20hrs%2048%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs 10 mins       ██████████████████░░░░░░░   73.59 % 
-Python                   28 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-SSH Config               18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Markdown                 2 hrs 11 mins       █████████████░░░░░░░░░░░░   51.87 % 
+Other                    52 mins             █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Python                   28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
+Image (png)              18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
+SSH Config               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   33 repos            ███████████░░░░░░░░░░░░░░   45.83 % 
-C++                      26 repos            █████████░░░░░░░░░░░░░░░░   36.11 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
-Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+Python                   33 repos            ████████████░░░░░░░░░░░░░   46.48 % 
+C++                      26 repos            █████████░░░░░░░░░░░░░░░░   36.62 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
 ```
 
 
