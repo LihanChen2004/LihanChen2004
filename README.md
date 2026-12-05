@@ -15,7 +15,7 @@ Learning · Building · Breaking · Fixing
 ### Coding lately
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C170%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C170%20hrs%2056%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-538%20hrs%2013%20mins-blue?style=flat)
 
@@ -23,21 +23,21 @@ Learning · Building · Breaking · Fixing
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs 3 mins        ██████████████░░░░░░░░░░░   56.66 % 
-Other                    52 mins             ██████░░░░░░░░░░░░░░░░░░░   24.33 % 
-Image (png)              18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
-SSH Config               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
-JavaScript               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+Markdown                 1 hr 41 mins        █████████████░░░░░░░░░░░░   51.59 % 
+Other                    54 mins             ███████░░░░░░░░░░░░░░░░░░   27.76 % 
+Image (png)              18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
+SSH Config               17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+JavaScript               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   33 repos            ████████████░░░░░░░░░░░░░   46.48 % 
-C++                      26 repos            █████████░░░░░░░░░░░░░░░░   36.62 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
-Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Python                   34 repos            ████████████░░░░░░░░░░░░░   47.22 % 
+C++                      26 repos            █████████░░░░░░░░░░░░░░░░   36.11 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 ```
 
 
