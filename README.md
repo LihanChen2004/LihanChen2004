@@ -15,19 +15,19 @@ Learning · Building · Breaking · Fixing
 ### Coding lately
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C174%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C176%20hrs%2032%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-544%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-549%20hrs%2025%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    7 hrs 22 mins       ████████████░░░░░░░░░░░░░   49.90 % 
-Markdown                 4 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   33.45 % 
-Python                   1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
-Image (png)              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
-C                        22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+Other                    8 hrs 35 mins       █████████████░░░░░░░░░░░░   52.60 % 
+Markdown                 5 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   32.27 % 
+Python                   1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
+Image (png)              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+C                        22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
 ```
 
 **I Mostly Code in Python** 
