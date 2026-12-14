@@ -23,11 +23,11 @@ Learning · Building · Breaking · Fixing
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 33 mins       ███████████████░░░░░░░░░░   58.78 % 
-Python                   1 hr 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
-Markdown                 1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-C                        35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-TeX                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+Other                    54 mins             ██████████████░░░░░░░░░░░   56.87 % 
+TeX                      18 mins             █████░░░░░░░░░░░░░░░░░░░░   19.06 % 
+Markdown                 10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
+SSH Config               7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
+JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
 ```
 
 **I Mostly Code in Python** 
