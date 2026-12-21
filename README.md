@@ -15,27 +15,27 @@ Learning · Building · Breaking · Fixing
 ### Coding lately
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C179%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C179%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-553%20hrs%2038%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-556%20hrs%2019%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-SSH Config               36 mins             ██████████░░░░░░░░░░░░░░░   40.24 % 
-Other                    27 mins             ████████░░░░░░░░░░░░░░░░░   30.67 % 
-Markdown                 26 mins             ███████░░░░░░░░░░░░░░░░░░   29.09 % 
+Other                    1 hr 25 mins        █████████████░░░░░░░░░░░░   53.97 % 
+SSH Config               46 mins             ███████░░░░░░░░░░░░░░░░░░   29.47 % 
+Markdown                 26 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   34 repos            ████████████░░░░░░░░░░░░░   47.89 % 
-C++                      25 repos            █████████░░░░░░░░░░░░░░░░   35.21 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
-Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Python                   32 repos            ████████████░░░░░░░░░░░░░   46.38 % 
+C++                      25 repos            █████████░░░░░░░░░░░░░░░░   36.23 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
+Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 ```
 
 
