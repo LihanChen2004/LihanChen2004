@@ -23,9 +23,9 @@ Learning · Building · Breaking · Fixing
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 28 mins       ██████████████████████░░░   86.34 % 
-SSH Config               50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+Other                    6 hrs 25 mins       ███████████████████████░░   92.84 % 
+Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+SSH Config               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
 ```
 
 **I Mostly Code in Python** 
