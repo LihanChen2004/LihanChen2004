@@ -17,15 +17,15 @@ Learning · Building · Breaking · Fixing
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C179%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-558%20hrs%2043%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-559%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 33 mins        █████████████████████░░░░   82.42 % 
-Markdown                 19 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
-SSH Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Other                    1 hr 33 mins        ███████████████████░░░░░░   77.27 % 
+Markdown                 27 mins             ██████░░░░░░░░░░░░░░░░░░░   22.72 % 
+SSH Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 **I Mostly Code in Python** 
